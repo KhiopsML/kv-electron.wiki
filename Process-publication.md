@@ -1,0 +1,5 @@
+-	[AUTO] A chaque tag commençant par v*, lancement de la CI avec publication de la release en DRAFT
+-	[Luc-Aurélien] dl de l’exe, signature et upload
+-	[Stéphane] modification du sha512
+-	[Stéphane] création de la release note
+-	[Stéphane] publication en Beta ou Latest
