@@ -1,0 +1,6 @@
+- checker que les unit tests sont OK
+- checker que les e2e tests sont OK
+- modifier le champ version du package.json en X.Y.Z
+- tagguer le code en vX.Y.Z
+- push sur MASTER
+- publier manuellement depuis Github Actions
