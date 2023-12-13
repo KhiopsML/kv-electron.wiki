@@ -4,3 +4,4 @@
 - tagguer le code en vX.Y.Z
 - push sur MASTER
 - publier manuellement depuis Github Actions
+- créer la release github et la release note
