@@ -1,4 +1,4 @@
-- [Stéphane] Vérifier les pbs de peer-dep, entre le package.json et le package.lock, si nécessaire supprimer le yarn.lock, tt réinstaller et tester 
+- [Stéphane] Vérifier les pbs de peer-dep, entre le package.json et le package.lock, si nécessaire supprimer le yarn.lock, package-lock.json, tt réinstaller et tester 
 - [Stéphane] pointer vers la bonne version du NPM de khiops-visualization
 - [Stéphane] modifier les champs version des package.json en X.Y.Z
 - [Stéphane] tagguer le code en vX.Y.Z
