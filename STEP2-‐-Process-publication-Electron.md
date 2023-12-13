@@ -5,3 +5,4 @@
 - [Stéphane] modification du sha512
 - [Stéphane] création de la release note
 - [Stéphane] publication en Beta ou Latest
+- [Stéphane] Fermer la milestone github
