@@ -6,7 +6,7 @@
 - [Luc-Aurélien] dl de l’exe, signature et upload
 - [Stéphane] modification du sha512 et supression du size dans latest.yml
 
-` $hash = Get-FileHash -Algorithm SHA512 -Path .\khiops-covisualization-Setup-11.0.5.exe `
+` $hash = Get-FileHash -Algorithm SHA512 -Path .\khiops-covisualization-Setup-X.Y.Z.exe `
 
 ` Write-Output $hash.Hash `
 - [Stéphane] création de la release note
