@@ -1,5 +1,5 @@
-- [Stéphane] Vérifier les pbs de peer-dep, entre le package.json et le package.lock, si nécessaire supprimer le yarn.lock, package-lock.json, tt réinstaller et tester 
 - [Stéphane] pointer vers la bonne version du NPM de khiops-visualization
+- [Stéphane] Vérifier les pbs de peer-dep, entre le package.json et le package.lock, si nécessaire supprimer le yarn.lock, package-lock.json, tt réinstaller et tester 
 - [Stéphane] modifier les champs version des package.json en X.Y.Z
 - [Stéphane] tagguer le code en vX.Y.Z
 - [AUTO] A chaque tag commençant par v*, lancement de la CI avec publication de la release en DRAFT
