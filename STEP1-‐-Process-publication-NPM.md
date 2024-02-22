@@ -5,3 +5,4 @@
 - push sur MASTER
 - publier manuellement depuis Github Actions
 - créer la release github et la release note
+- fermer la milestone github
